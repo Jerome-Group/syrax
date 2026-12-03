@@ -4,8 +4,7 @@ Syrax is the public, MIT-licensed reference repository for my personal chatbot s
 pieces fit together, how it is set up, and which runtime boundaries keep private state private.
 It is intended for people who want to understand, run, or adapt the system.
 
-A [Jerome-Group](https://github.com/Jerome-Group) repository. Start with [`MAP.md`](MAP.md) for
-the layout and [`AGENTS.md`](AGENTS.md) for the working rules.
+Read [AGENTS.md](AGENTS.md) and [runtime verification](docs/runtime-verification.md).
 
 ## Status
 
@@ -28,7 +27,6 @@ Media capability and a fresh end-to-end acceptance run remain tracked work; see
 - [`src/adapter/`](src/adapter/) — Syrax's decisions as one generated runtime configuration.
 - [`src/supervision/`](src/supervision/) — the LaunchAgent and the wrapper's pre-flight, generated the same way.
 - [`runtime/package.json`](runtime/package.json) — the runtime pin, whose lockfile is the pin itself.
-- [`docs/adr/`](docs/adr/) — decisions that cannot be recovered from the future code alone.
 
 ## Getting started
 
@@ -51,6 +49,4 @@ runtime root outside this checkout; `.gitignore` is a backstop, not a substitute
 ## License
 
 Syrax is MIT licensed. The license covers the project's own code and documentation only; runtimes,
-models, prompts, and other dependencies retain their own terms. See
-[`docs/adr/0002-the-public-boundary-and-mit-license.md`](docs/adr/0002-the-public-boundary-and-mit-license.md)
-for the decision behind the grant.
+models, prompts, and other dependencies retain their own terms.
